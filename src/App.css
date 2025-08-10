@@ -1,0 +1,128 @@
+/* Background styling */
+.app-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ebf8ff, #f3e8ff);
+}
+
+/* Background blobs */
+.blob {
+  position: absolute;
+  width: 18rem;
+  height: 18rem;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+  filter: blur(60px);
+  opacity: 0.3;
+  animation: pulse 6s infinite ease-in-out;
+}
+
+.blob-blue {
+  background-color: #93c5fd;
+  top: 0;
+  left: 0;
+}
+
+.blob-purple {
+  background-color: #d8b4fe;
+  top: 50%;
+  right: 0;
+  animation-delay: 2s;
+}
+
+.blob-pink {
+  background-color: #f9a8d4;
+  bottom: 0;
+  left: 35%;
+  animation-delay: 4s;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.1); opacity: 0.4; }
+}
+
+/* Card styling */
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 32rem;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  backdrop-filter: blur(5px);
+}
+
+.card h1 {
+  font-size: 1.875rem;
+  font-weight: 800;
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 1.5rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-row input {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  outline: none;
+}
+
+.input-row input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96,165,250,0.5);
+}
+
+.button {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #1d4ed8;
+}
+
+.url-box {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.url-box a {
+  word-break: break-all;
+}
+
+.clear-btn {
+  margin-top: 0.75rem;
+  background: #ef4444;
+  color: white;
+  padding: 0.25rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
